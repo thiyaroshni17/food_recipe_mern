@@ -1,0 +1,244 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-size: 20px;
+    box-sizing: border-box;
+}
+
+.box1{
+    display: flex;
+    margin-top: 150px;
+}
+.left{
+    width: 60%;
+    margin-left: 30px;
+}
+.left p{
+    margin-top: 20px;
+}
+.left button{
+    margin-top: 20px;
+    background-color: rgb(2, 36, 46);
+    color: white;
+    padding: 10px 15px 10px 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 20px;
+}
+.right{
+    margin-left: 20px;
+}
+header{
+     position: fixed;
+     top:0;
+     width: 100%;
+     background-color: white;
+     margin-top: 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    padding-right: 70px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+
+}
+header ul{
+    display: flex;
+    list-style-type: none;
+    column-gap: 40px;
+    color: rgb(58, 56, 56);
+}
+header ul li:nth-child(4){
+    background-color: rgb(2, 36, 46);
+    color: white;
+    padding: 5px 10px 5px 10px;
+    border-radius: 15px;
+    font-size: 18px;
+}
+footer{
+    text-align: center;
+    background-color: rgb(2, 36, 46);
+    padding: 20px;
+    margin-top: 50px; 
+    color: white;
+}
+.card-container{
+    display: flex;
+    margin-left: 40px; 
+    display: grid; 
+    grid-template-columns: repeat(4,1fr);
+    
+}
+.card{
+   
+    margin: 30px;
+    align-items: center;
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+}
+.img{
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+.card-body{
+    background-color: rgb(13, 182, 182);
+    padding: 10px;
+}
+.card-body2{
+    display: flex;
+    justify-content: space-between;
+}
+.title{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 10px;
+}
+.modal{
+    margin-top:10%; 
+    margin-left: 50%;
+    border: none; 
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px; 
+    position: fixed;
+    z-index:10001;
+    transform: translate(-50%,-50%);
+}
+.box{
+    height: fit-content;
+    width: 500px;
+    padding: 60px;
+}
+.input1{
+    margin-left: 70px;
+    margin-top: 20px;
+    padding: 5px;
+    font-size: 15px;
+    outline: none;
+}
+.input2{
+    margin-left: 40px;
+   
+    padding: 5px;
+    outline: none;
+    font-size: 15px;
+}
+.login{
+    margin-left: 40%;
+    margin-top: 50px;
+    padding: 5px 15px 5px 15px;
+    font-size: 20px;
+    border-radius: 30px;
+    border: none;
+    background-color: #00cba9;
+}
+
+.hello{
+    display: flex;
+    margin-left: 25%;
+    margin-top: 30px;
+}
+.account{
+    padding-left: 5px;
+    text-decoration: underline;
+    color:   #00cba9;
+}
+.backdrop{
+    position: fixed;
+    backdrop-filter: blur(5px);
+    inset:0;
+    background-color: rgba(0, 0, 0, 0.3);
+    z-index: 10000;
+}
+.close{
+    display: flex;
+    position: relative;
+    left: 380px;
+    bottom: 70px;
+}
+.close:hover{
+    background-color: red;
+    color: white;
+    width: fit-content;
+}
+.error{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    color: red;
+}
+.recipemodal{
+    padding-left: 300px;
+}
+.recipeform{
+    height: fit-content;
+    width: fit-content;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px; 
+    padding:  50px;
+  
+   
+}
+.topic{
+    display: flex;
+    justify-content: center;
+}
+.sharebtn{
+    
+   margin-left: 250px;
+   padding: 10px 15px;
+   font-size: 18px;
+   border-radius: 30px;
+   background-color: #00cba9;
+   border: none;
+   margin-top: 20px;
+}
+table{
+    border-collapse: separate;
+    border-spacing: 60px 30px;
+    font-size: 18px;
+}
+textarea{
+    outline: none;
+    padding: 5px;
+    font-size: 18px;
+    width: 400px;
+}
+.closeshare{
+     position: absolute;
+     right: 420px;
+     top: 30px;
+    
+}
+.closeshare:hover{
+    background-color: red;
+    color: white;
+}
+.div1 textarea{
+     margin-left: 120px;
+     height: 30px;
+}
+.div2 textarea{
+     margin-left: 67px;
+    
+}
+.div3 textarea{
+    margin-left: 70px;
+     height: 100px;
+}
+.div4 input{
+    margin-left: 114px;
+    font-size: 18px;
+    padding: 5px;
+}
+.div5 input{
+    margin-left: 58px;
+    font-size: 18px;
+    padding: 5px;
+}
+.div1{
+    margin: 30px 0;
+}
+
+.div3{
+     margin: 30px 0;
+}
+.div5{
+    margin: 30px 0;
+}
